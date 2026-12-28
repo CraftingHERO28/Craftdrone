@@ -1,4 +1,4 @@
-<img width="1097" height="855" alt="remote PCB (1)" src="https://github.com/user-attachments/assets/99a7f150-b397-45be-b2a4-a954cd123e5c" /># CraftDone – THT Quadcopter Project
+# CraftDone – THT Quadcopter Project
 
 ## 1. Project Overview
 
@@ -93,4 +93,5 @@ The design still needs to be assembled and thoroughly tested. In particular, the
 <img width="1886" height="881" alt="Screenshot 2026-12-27 103435" src="https://github.com/user-attachments/assets/958f43c2-807d-40e2-a34a-47cfe113592e" />
 <img width="1160" height="849" alt="Screenshot 2026-12-26 190002" src="https://github.com/user-attachments/assets/5bb3e9dd-eaf5-4f35-b2a0-ebb520b42707" />
 <img width="1385" height="805" alt="Screenshot 2026-12-26 120535" src="https://github.com/user-attachments/assets/277cd078-dcd1-4673-9dfa-aa83bce93648" />
+<img width="1097" height="855" alt="remote PCB (1)" src="https://github.com/user-attachments/assets/99a7f150-b397-45be-b2a4-a954cd123e5c" />
 
