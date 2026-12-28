@@ -1,0 +1,6579 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "489294cb-fb30-4123-b886-04ea041ac3d4")
+	(paper "A1")
+	(title_block
+		(title "QuadTHT Flight Controller - wired prototype")
+		(date "2026-12-25")
+		(rev "A - wired prototype")
+		(company "QuadTHT / youth open hardware")
+	)
+	(lib_symbols
+		(symbol "QuadTHT:CAP_10"
+			(pin_names
+				(offset 0.5)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "100nF THT decoupling"
+				(at 0 -5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "QuadTHT:C_Disc_P2.54"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "CAP"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(symbol "CAP_10_0_1"
+				(rectangle
+					(start -15.24 2.54)
+					(end 15.24 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "CAP_10_1_1"
+				(pin passive line
+					(at -17.78 1.27 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -1.27 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "QuadTHT:DIODE_4"
+			(pin_names
+				(offset 0.5)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "SB550 Schottky 5A / 50V"
+				(at 0 -5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "QuadTHT:DO201AD_P15.24"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "DIODE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(symbol "DIODE_4_0_1"
+				(rectangle
+					(start -15.24 2.54)
+					(end 15.24 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "DIODE_4_1_1"
+				(pin passive line
+					(at -17.78 1.27 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -1.27 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "QuadTHT:ELKO_9"
+			(pin_names
+				(offset 0.5)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "470uF / 10V low-ESR bulk"
+				(at 0 -5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "QuadTHT:CP_Radial_D8_P3.5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "ELKO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(symbol "ELKO_9_0_1"
+				(rectangle
+					(start -15.24 2.54)
+					(end 15.24 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "ELKO_9_1_1"
+				(pin passive line
+					(at -17.78 1.27 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -1.27 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "QuadTHT:HDR1X2_6"
+			(pin_names
+				(offset 0.5)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "M1 MOTOR / VBAT + SW"
+				(at 0 -5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "QuadTHT:PinHeader_1x02_P2.54"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "HDR1X2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(symbol "HDR1X2_6_0_1"
+				(rectangle
+					(start -15.24 2.54)
+					(end 15.24 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "HDR1X2_6_1_1"
+				(pin passive line
+					(at -17.78 1.27 0)
+					(length 2.54)
+					(name "VBAT"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -1.27 0)
+					(length 2.54)
+					(name "MOTOR-"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "QuadTHT:HDR1X2_8"
+			(pin_names
+				(offset 0.5)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "ARM enable jumper / external switch"
+				(at 0 -5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "QuadTHT:PinSocket_1x02_P2.54"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "HDR1X2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(symbol "HDR1X2_8_0_1"
+				(rectangle
+					(start -15.24 2.54)
+					(end 15.24 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "HDR1X2_8_1_1"
+				(pin passive line
+					(at -17.78 1.27 0)
+					(length 2.54)
+					(name "ARM"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -1.27 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "QuadTHT:HDR1X8_2"
+			(pin_names
+				(offset 0.5)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 12.66 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "GY-521 / MPU-6050 module (1x8 socket)"
+				(at 0 -12.66 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "QuadTHT:Socket_1x08_P2.54"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "HDR1X8"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(symbol "HDR1X8_2_0_1"
+				(rectangle
+					(start -15.24 10.16)
+					(end 15.24 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "HDR1X8_2_1_1"
+				(pin passive line
+					(at -17.78 8.89 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 6.35 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 3.81 0)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 1.27 0)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -1.27 0)
+					(length 2.54)
+					(name "XDA"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -3.81 0)
+					(length 2.54)
+					(name "XCL"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -6.35 0)
+					(length 2.54)
+					(name "AD0"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -8.89 0)
+					(length 2.54)
+					(name "INT"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "QuadTHT:LED_11"
+			(pin_names
+				(offset 0.5)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "3mm red status LED"
+				(at 0 -5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "QuadTHT:LED_D3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "LED"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(symbol "LED_11_0_1"
+				(rectangle
+					(start -15.24 2.54)
+					(end 15.24 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LED_11_1_1"
+				(pin passive line
+					(at -17.78 1.27 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -1.27 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "QuadTHT:PICO_1"
+			(pin_names
+				(offset 0.5)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 53.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "Raspberry Pi Pico WH (plug-in)"
+				(at 0 -53.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "QuadTHT:PicoWH_Socket_2x20"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "PICO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(symbol "PICO_1_0_1"
+				(rectangle
+					(start -15.24 50.8)
+					(end 15.24 -50.8)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "PICO_1_1_1"
+				(pin passive line
+					(at -17.78 49.53 0)
+					(length 2.54)
+					(name "GP0/SDA"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 46.99 0)
+					(length 2.54)
+					(name "GP1/SCL"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 44.45 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 41.91 0)
+					(length 2.54)
+					(name "GP2/M1_PWM"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 39.37 0)
+					(length 2.54)
+					(name "GP3/M2_PWM"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 36.83 0)
+					(length 2.54)
+					(name "GP4/M3_PWM"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 34.29 0)
+					(length 2.54)
+					(name "GP5/M4_PWM"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 31.75 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 29.21 0)
+					(length 2.54)
+					(name "GP6/ARM"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 26.67 0)
+					(length 2.54)
+					(name "GP7/LED"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 24.13 0)
+					(length 2.54)
+					(name "GP8/IMU_INT"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 21.59 0)
+					(length 2.54)
+					(name "GP9/NC"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 19.05 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 16.51 0)
+					(length 2.54)
+					(name "GP10/NC"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 13.97 0)
+					(length 2.54)
+					(name "GP11/NC"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 11.43 0)
+					(length 2.54)
+					(name "GP12/NC"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 8.89 0)
+					(length 2.54)
+					(name "GP13/NC"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 6.35 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 3.81 0)
+					(length 2.54)
+					(name "GP14/NC"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 1.27 0)
+					(length 2.54)
+					(name "GP15/NC"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -1.27 0)
+					(length 2.54)
+					(name "GP16/NC"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -3.81 0)
+					(length 2.54)
+					(name "GP17/NC"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -6.35 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -8.89 0)
+					(length 2.54)
+					(name "GP18/NC"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -11.43 0)
+					(length 2.54)
+					(name "GP19/NC"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -13.97 0)
+					(length 2.54)
+					(name "GP20/NC"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -16.51 0)
+					(length 2.54)
+					(name "GP21/NC"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -19.05 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -21.59 0)
+					(length 2.54)
+					(name "GP22/NC"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -24.13 0)
+					(length 2.54)
+					(name "RUN"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -26.67 0)
+					(length 2.54)
+					(name "GP26/ADC0"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -29.21 0)
+					(length 2.54)
+					(name "GP27/ADC1"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -31.75 0)
+					(length 2.54)
+					(name "AGND"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -34.29 0)
+					(length 2.54)
+					(name "GP28/ADC2"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -36.83 0)
+					(length 2.54)
+					(name "ADC_VREF"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -39.37 0)
+					(length 2.54)
+					(name "3V3_OUT"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -41.91 0)
+					(length 2.54)
+					(name "3V3_EN"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -44.45 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -46.99 0)
+					(length 2.54)
+					(name "VSYS"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -49.53 0)
+					(length 2.54)
+					(name "VBUS"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "QuadTHT:RES_5"
+			(pin_names
+				(offset 0.5)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "100R Gate series"
+				(at 0 -5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "QuadTHT:R_Axial_P10.16"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "RES"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(symbol "RES_5_0_1"
+				(rectangle
+					(start -15.24 2.54)
+					(end 15.24 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "RES_5_1_1"
+				(pin passive line
+					(at -17.78 1.27 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -1.27 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "QuadTHT:TERM2_7"
+			(pin_names
+				(offset 0.5)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "1S LiPo input (VBAT/GND)"
+				(at 0 -5.04 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "QuadTHT:DG127_2P_5.08"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "TERM2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(symbol "TERM2_7_0_1"
+				(rectangle
+					(start -15.24 2.54)
+					(end 15.24 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TERM2_7_1_1"
+				(pin passive line
+					(at -17.78 1.27 0)
+					(length 2.54)
+					(name "VBAT"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -1.27 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "QuadTHT:TO220_3"
+			(pin_names
+				(offset 0.5)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 0 6.31 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "IRLZ44N Logic-Level MOSFET"
+				(at 0 -6.31 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "QuadTHT:TO220_Vertical"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "TO220"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(symbol "TO220_3_0_1"
+				(rectangle
+					(start -15.24 3.81)
+					(end 15.24 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TO220_3_1_1"
+				(pin passive line
+					(at -17.78 2.54 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 0 0)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -2.54 0)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.78 0.78)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "REV A | All connections are drawn with physical schematic wires. Plug-in modules may contain SMD internally."
+		(exclude_from_sim no)
+		(at 25 25 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "b114f5eb-e9c1-4105-9d07-ab4c1d10c75d")
+	)
+	(no_connect
+		(at 78.74 219.71)
+		(uuid "063316cc-b0a4-4be5-81a5-1d88d9d29264")
+	)
+	(no_connect
+		(at 78.74 217.17)
+		(uuid "06cbe376-a296-4a9e-adea-263e8ae24ea8")
+	)
+	(no_connect
+		(at 78.74 199.39)
+		(uuid "18a96b48-54ee-4817-8acc-850e13e55bbe")
+	)
+	(no_connect
+		(at 78.74 240.03)
+		(uuid "1ad46867-2369-462a-90cc-0f62b8ab5934")
+	)
+	(no_connect
+		(at 165.1 153.67)
+		(uuid "23571e0f-dc0f-4b82-a5c3-127d4eaf1392")
+	)
+	(no_connect
+		(at 78.74 214.63)
+		(uuid "2cdef957-89e9-42fb-af08-954b02e14dd5")
+	)
+	(no_connect
+		(at 78.74 224.79)
+		(uuid "37020e59-98bb-4288-aea5-b1873d120b23")
+	)
+	(no_connect
+		(at 78.74 252.73)
+		(uuid "4af9955c-092e-48d7-bdba-8ae649a86653")
+	)
+	(no_connect
+		(at 78.74 250.19)
+		(uuid "5bf3407e-e9f7-4fcb-9795-4e5dbe4cbefe")
+	)
+	(no_connect
+		(at 78.74 204.47)
+		(uuid "682465e7-2cc5-4a27-91ad-7b4dfd5ffeef")
+	)
+	(no_connect
+		(at 78.74 232.41)
+		(uuid "692dc9e5-6e3a-44e6-8a4b-a9b5304e910f")
+	)
+	(no_connect
+		(at 78.74 201.93)
+		(uuid "7d95cb7f-a3be-4597-b8fc-cf84e2e149ee")
+	)
+	(no_connect
+		(at 78.74 212.09)
+		(uuid "8f7d4c46-d3b7-4a51-b1b7-b6e311dfc8d4")
+	)
+	(no_connect
+		(at 78.74 265.43)
+		(uuid "a3349304-60ce-4be3-8e8b-c9bfabfa2594")
+	)
+	(no_connect
+		(at 78.74 194.31)
+		(uuid "a62e8fb4-093b-49c9-a965-f24821b8f3cd")
+	)
+	(no_connect
+		(at 78.74 229.87)
+		(uuid "aa8f1f49-0c0e-4ffc-98e7-33a6ebb4def6")
+	)
+	(no_connect
+		(at 78.74 237.49)
+		(uuid "afd682df-3a82-466b-a2c5-b2aa11e25f0c")
+	)
+	(no_connect
+		(at 78.74 245.11)
+		(uuid "b6632d4f-7d04-4f86-90b3-5cc187e5d47d")
+	)
+	(no_connect
+		(at 78.74 257.81)
+		(uuid "b97ea212-f40a-45de-a37f-95b4a2a7fbe9")
+	)
+	(no_connect
+		(at 78.74 227.33)
+		(uuid "c9ae1777-4d9d-4957-b06f-ac4862786951")
+	)
+	(no_connect
+		(at 78.74 207.01)
+		(uuid "dc02230b-5337-4546-a101-3f7f3ba2b241")
+	)
+	(no_connect
+		(at 165.1 156.21)
+		(uuid "fd12d3aa-46d8-4a2a-a645-3b89a09be8f9")
+	)
+	(wire
+		(pts
+			(xy 78.74 242.57) (xy 73.66 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01015a9d-a8aa-4844-a238-2c1b01fb38f4")
+	)
+	(wire
+		(pts
+			(xy 78.74 186.69) (xy 73.66 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "033b94b5-bd54-4039-b19d-1cff1d0e6610")
+	)
+	(wire
+		(pts
+			(xy 331.47 241.3) (xy 326.39 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "055e714e-0b50-4869-890e-d55def39026c")
+	)
+	(wire
+		(pts
+			(xy 388.62 167.64) (xy 383.54 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "057544ed-f082-4b51-82c5-5f6b03294860")
+	)
+	(wire
+		(pts
+			(xy 78.74 255.27) (xy 73.66 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0816688b-a4a4-4e19-9ca8-55d4a8def5c9")
+	)
+	(wire
+		(pts
+			(xy 165.1 148.59) (xy 160.02 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "090c54b6-6342-4ed9-b8b8-8ee14c083b4d")
+	)
+	(wire
+		(pts
+			(xy 331.47 189.23) (xy 326.39 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e673bee-6872-4026-82b3-3f10775d63f4")
+	)
+	(wire
+		(pts
+			(xy 386.08 248.92) (xy 381 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "104d6835-3568-4884-a130-fc7ab5aaa9df")
+	)
+	(wire
+		(pts
+			(xy 331.47 248.92) (xy 326.39 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12e2366c-a740-4eb7-8dc2-4ea2d5b5ba16")
+	)
+	(wire
+		(pts
+			(xy 386.08 189.23) (xy 381 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1846f1ed-b26a-46a7-b116-367eaa776833")
+	)
+	(wire
+		(pts
+			(xy 279.4 191.77) (xy 274.32 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1879014d-775b-47dd-8860-38256afa7320")
+	)
+	(wire
+		(pts
+			(xy 78.74 209.55) (xy 73.66 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18b5e3a4-e487-4888-99ef-12039de8af56")
+	)
+	(wire
+		(pts
+			(xy 386.08 251.46) (xy 381 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "219e4780-972a-4d2c-82e5-d09ec2233ff4")
+	)
+	(wire
+		(pts
+			(xy 208.28 201.93) (xy 203.2 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "224d1b75-4600-43e0-b562-afeeb680c4b3")
+	)
+	(wire
+		(pts
+			(xy 78.74 234.95) (xy 73.66 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22a8bc36-2b3f-47d8-8002-830466ab713b")
+	)
+	(wire
+		(pts
+			(xy 331.47 243.84) (xy 326.39 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a35f305-a279-4fb3-8106-f96d7388db38")
+	)
+	(wire
+		(pts
+			(xy 279.4 238.76) (xy 274.32 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b1732dc-9567-4a58-ac24-5d2c0b2175fb")
+	)
+	(wire
+		(pts
+			(xy 165.1 158.75) (xy 160.02 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ba4f0a0-7f45-4bc2-b901-320b05fe7946")
+	)
+	(wire
+		(pts
+			(xy 208.28 180.34) (xy 203.2 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "353749b9-e430-4e8b-a87a-8c6f85f94228")
+	)
+	(wire
+		(pts
+			(xy 137.16 247.65) (xy 132.08 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3613042d-77fb-4121-8c3f-28e00a3a71b7")
+	)
+	(wire
+		(pts
+			(xy 208.28 182.88) (xy 203.2 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36ca022d-80f0-4a07-bdeb-74538263de05")
+	)
+	(wire
+		(pts
+			(xy 209.55 327.66) (xy 204.47 327.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38016943-1f3e-408f-b3b5-613051e96bc3")
+	)
+	(wire
+		(pts
+			(xy 386.08 297.18) (xy 381 297.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f7d18f2-53c4-403f-b016-71fcd153f2cc")
+	)
+	(wire
+		(pts
+			(xy 386.08 243.84) (xy 381 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fd7a30a-b99b-4777-9e7e-2a56bf403b15")
+	)
+	(wire
+		(pts
+			(xy 78.74 168.91) (xy 73.66 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40d10887-3d70-4953-bfbc-3b804ff616a3")
+	)
+	(wire
+		(pts
+			(xy 386.08 191.77) (xy 381 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "416bc815-eefe-4a43-92dd-673de55492dd")
+	)
+	(wire
+		(pts
+			(xy 279.4 294.64) (xy 274.32 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "422ee718-373a-4e7e-8064-69e8b82b795c")
+	)
+	(wire
+		(pts
+			(xy 331.47 269.24) (xy 326.39 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "438b9a40-05b8-4bd5-9c69-4fdad8e9fef3")
+	)
+	(wire
+		(pts
+			(xy 331.47 205.74) (xy 326.39 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44ae2678-454b-4d58-90b3-76feb146319f")
+	)
+	(wire
+		(pts
+			(xy 279.4 292.1) (xy 274.32 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "454d8d04-2c3a-4dbe-a310-e9a24426e830")
+	)
+	(wire
+		(pts
+			(xy 387.35 326.39) (xy 382.27 326.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b18896f-804f-4357-9f40-12866a7b5ef2")
+	)
+	(wire
+		(pts
+			(xy 281.94 162.56) (xy 276.86 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b5bfe19-cdb9-49bc-95f2-f8d5972ccb0e")
+	)
+	(wire
+		(pts
+			(xy 386.08 241.3) (xy 381 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4eccebef-6130-4c19-a93f-a6bf08435eb2")
+	)
+	(wire
+		(pts
+			(xy 331.47 191.77) (xy 326.39 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50652b66-bea0-428d-a7ff-070d275205c9")
+	)
+	(wire
+		(pts
+			(xy 208.28 204.47) (xy 203.2 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58c9242a-28f8-4984-bdf5-2ae253884181")
+	)
+	(wire
+		(pts
+			(xy 332.74 326.39) (xy 327.66 326.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a639203-22d8-46be-a4c8-ff26661343fd")
+	)
+	(wire
+		(pts
+			(xy 334.01 167.64) (xy 328.93 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f4bfe2d-3a8c-4179-930e-ba49cc89af03")
+	)
+	(wire
+		(pts
+			(xy 209.55 292.1) (xy 204.47 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fe7bf42-a382-4786-b4a4-88fa8eb17f3d")
+	)
+	(wire
+		(pts
+			(xy 137.16 270.51) (xy 132.08 270.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "613c2e5a-3729-4c98-aae3-f718417d1511")
+	)
+	(wire
+		(pts
+			(xy 208.28 247.65) (xy 203.2 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "614c83c6-e93d-4c9a-9665-22b362db55c6")
+	)
+	(wire
+		(pts
+			(xy 386.08 294.64) (xy 381 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63380bc0-5781-40ab-9dda-ef7194693481")
+	)
+	(wire
+		(pts
+			(xy 165.1 151.13) (xy 160.02 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64880e19-53f1-4212-9d1f-4f3e00c4b1b3")
+	)
+	(wire
+		(pts
+			(xy 137.16 267.97) (xy 132.08 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66e62131-090c-4bae-9dba-fe38df51cd3a")
+	)
+	(wire
+		(pts
+			(xy 331.47 271.78) (xy 326.39 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6795434d-26e6-4147-8f1d-bbc48f1a68a5")
+	)
+	(wire
+		(pts
+			(xy 280.67 327.66) (xy 275.59 327.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73b11ecd-961f-477c-9f3c-383322574186")
+	)
+	(wire
+		(pts
+			(xy 280.67 325.12) (xy 275.59 325.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "760bd536-389f-46de-9168-68937d662f8b")
+	)
+	(wire
+		(pts
+			(xy 78.74 179.07) (xy 73.66 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "793ce782-e0b6-443b-be98-7c6143b15cb2")
+	)
+	(wire
+		(pts
+			(xy 165.1 161.29) (xy 160.02 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a070100-6e33-4dc2-b185-5d91972dc7f2")
+	)
+	(wire
+		(pts
+			(xy 78.74 222.25) (xy 73.66 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bc95237-7313-4175-9235-667fb1326dc9")
+	)
+	(wire
+		(pts
+			(xy 137.16 182.88) (xy 132.08 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8292bd48-3b75-48fb-bf7f-54b5b2d2d757")
+	)
+	(wire
+		(pts
+			(xy 279.4 243.84) (xy 274.32 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83d9157f-2916-4f90-ad68-958666471bd0")
+	)
+	(wire
+		(pts
+			(xy 165.1 146.05) (xy 160.02 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "849be107-0a01-46ac-9a58-e02cf6b820e8")
+	)
+	(wire
+		(pts
+			(xy 137.16 201.93) (xy 132.08 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86c447e8-3ca5-4a5c-bcfb-423ea0ebf614")
+	)
+	(wire
+		(pts
+			(xy 388.62 165.1) (xy 383.54 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86f538d5-41ba-409e-bfd4-d36fa28b2756")
+	)
+	(wire
+		(pts
+			(xy 334.01 165.1) (xy 328.93 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ced7d84-5570-4da1-8af2-6ae25e5abd36")
+	)
+	(wire
+		(pts
+			(xy 78.74 166.37) (xy 73.66 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4314667-bc38-4679-b827-caefefd36005")
+	)
+	(wire
+		(pts
+			(xy 281.94 165.1) (xy 276.86 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8dfff1d-ba04-4fbb-8afd-5cad59062aa2")
+	)
+	(wire
+		(pts
+			(xy 78.74 260.35) (xy 73.66 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa873ce1-4612-4a89-8dee-61113f3a9dc4")
+	)
+	(wire
+		(pts
+			(xy 78.74 191.77) (xy 73.66 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac021655-92b7-4e79-a15c-7ca9cc7bb078")
+	)
+	(wire
+		(pts
+			(xy 78.74 247.65) (xy 73.66 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acefaebe-97f1-46fe-803a-1c4df18b0b37")
+	)
+	(wire
+		(pts
+			(xy 331.47 294.64) (xy 326.39 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adf87c21-bb4f-4a1a-8e29-aaced999466e")
+	)
+	(wire
+		(pts
+			(xy 331.47 203.2) (xy 326.39 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af6a80a2-c54f-45a9-9cf1-da4e2bc3c078")
+	)
+	(wire
+		(pts
+			(xy 137.16 180.34) (xy 132.08 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0990970-1b9b-47bc-b766-9f65931251ff")
+	)
+	(wire
+		(pts
+			(xy 279.4 186.69) (xy 274.32 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b733df5d-ca8b-402a-9f2e-318281b31c3f")
+	)
+	(wire
+		(pts
+			(xy 281.94 167.64) (xy 276.86 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b871dfc9-5e1a-49ff-9a0c-1d97ec3d4721")
+	)
+	(wire
+		(pts
+			(xy 78.74 173.99) (xy 73.66 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8beca04-73b9-46d6-9cc9-ac112c3faf3e")
+	)
+	(wire
+		(pts
+			(xy 208.28 270.51) (xy 203.2 270.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb989dde-e5eb-4689-a531-ccfb15392945")
+	)
+	(wire
+		(pts
+			(xy 209.55 325.12) (xy 204.47 325.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc717de1-305b-4da3-bd60-72a3108b508d")
+	)
+	(wire
+		(pts
+			(xy 208.28 250.19) (xy 203.2 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf73ca85-fd7a-406e-9625-8aec89bc9709")
+	)
+	(wire
+		(pts
+			(xy 137.16 250.19) (xy 132.08 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf8c4f66-5c2f-4f5c-8c2f-421ff6db9d69")
+	)
+	(wire
+		(pts
+			(xy 78.74 196.85) (xy 73.66 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1eb234a-9f0a-4326-887e-f37489e23beb")
+	)
+	(wire
+		(pts
+			(xy 78.74 262.89) (xy 73.66 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf20eb25-38c3-4814-a9a3-f91faf8df871")
+	)
+	(wire
+		(pts
+			(xy 331.47 251.46) (xy 326.39 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4b94598-f85b-42e5-a16e-21d50f85961b")
+	)
+	(wire
+		(pts
+			(xy 279.4 297.18) (xy 274.32 297.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d71a0bfc-00b9-41fc-a48c-f22c1bde58ff")
+	)
+	(wire
+		(pts
+			(xy 332.74 328.93) (xy 327.66 328.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5d1d18e-13ea-43cc-bfe0-65655c89dfa1")
+	)
+	(wire
+		(pts
+			(xy 279.4 189.23) (xy 274.32 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e99ed593-d4bb-46ed-92f7-b4db9494997f")
+	)
+	(wire
+		(pts
+			(xy 209.55 294.64) (xy 204.47 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb73d4c6-977f-43c7-8f35-cbff31eae953")
+	)
+	(wire
+		(pts
+			(xy 387.35 328.93) (xy 382.27 328.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edc9c61f-d56e-4716-bd08-913dd5a48f7c")
+	)
+	(wire
+		(pts
+			(xy 78.74 176.53) (xy 73.66 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eefc758e-2a96-4082-853a-1c8ce1d790a5")
+	)
+	(wire
+		(pts
+			(xy 331.47 297.18) (xy 326.39 297.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3b43a43-0363-4d5b-8a2c-fc72e03b23ef")
+	)
+	(wire
+		(pts
+			(xy 165.1 143.51) (xy 160.02 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4529d4b-bcbe-4251-979c-8f7b13e676cf")
+	)
+	(wire
+		(pts
+			(xy 279.4 241.3) (xy 274.32 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f67adbcd-aea6-4c14-b8a4-eaa5b2accbe5")
+	)
+	(wire
+		(pts
+			(xy 78.74 184.15) (xy 73.66 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7503860-b550-4573-88dc-fe5dd3e68adb")
+	)
+	(wire
+		(pts
+			(xy 137.16 204.47) (xy 132.08 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9a24d11-93d6-4d3d-a808-661743aa0bf1")
+	)
+	(wire
+		(pts
+			(xy 78.74 181.61) (xy 73.66 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbe489af-09f4-42e9-a8a9-eb1c226002f1")
+	)
+	(wire
+		(pts
+			(xy 78.74 189.23) (xy 73.66 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc845c12-8dfa-4dd2-bbad-7e32b6ec8ab5")
+	)
+	(wire
+		(pts
+			(xy 208.28 267.97) (xy 203.2 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd4a0348-fe48-42ce-895a-7253f1b39b00")
+	)
+	(wire
+		(pts
+			(xy 78.74 171.45) (xy 73.66 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdca3cd3-ba67-4ad2-9024-bdaa12129606")
+	)
+	(label "M3_SW"
+		(at 274.32 241.3 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "02851bbb-fb13-49eb-acbb-942037366d3e")
+	)
+	(label "3V3"
+		(at 275.59 325.12 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "0c96ce18-6338-4769-973f-201f150a00c7")
+	)
+	(label "GND"
+		(at 276.86 167.64 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "0dddec81-8bf0-4229-b86c-aca139b375ea")
+	)
+	(label "ARM_SIG"
+		(at 381 248.92 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "0e6b97b4-4648-4f86-82c4-0185d8f859c2")
+	)
+	(label "IMU_INT"
+		(at 73.66 191.77 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "1421570b-b1fb-4c16-b9e7-490fe1dee4ef")
+	)
+	(label "M4_GATE"
+		(at 132.08 270.51 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "17b1ed7e-570d-41a9-b95c-96e3de36581e")
+	)
+	(label "M4_PWM"
+		(at 73.66 181.61 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "19d2a4a2-e541-47a5-b7c6-d4e1b109f3b2")
+	)
+	(label "BAT_SENSE"
+		(at 204.47 325.12 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "1a1b1d17-4811-4049-bbac-c78005209a68")
+	)
+	(label "GND"
+		(at 274.32 243.84 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "1aaa0b49-7c5b-4d14-9193-b2c1ef1c4786")
+	)
+	(label "VBAT"
+		(at 381 189.23 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "1e179291-47b6-4df9-9dfa-d4ba29fcd6ac")
+	)
+	(label "M2_GATE"
+		(at 203.2 201.93 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "23bb6cef-f16d-4647-9470-5a44597d193c")
+	)
+	(label "VBAT"
+		(at 326.39 297.18 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "25cb9fb8-22c2-4283-977f-d14df8ef8dc9")
+	)
+	(label "GND"
+		(at 73.66 234.95 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "2860275b-d7a8-4169-a72c-96c5106b7a02")
+	)
+	(label "M4_SW"
+		(at 274.32 294.64 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "2abd12ed-8efc-4560-8daf-1eb6103d0647")
+	)
+	(label "IMU_SDA"
+		(at 160.02 151.13 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "2f4fcaef-999a-4d90-bad1-4b9e612c27ff")
+	)
+	(label "VBAT"
+		(at 204.47 292.1 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "337bb1c8-a224-40d3-9d37-37ebc69a34f0")
+	)
+	(label "ARM_SIG"
+		(at 73.66 186.69 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "3448ed0c-76c7-4cdb-ab2d-295c02acde41")
+	)
+	(label "GND"
+		(at 73.66 196.85 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "34a11973-9251-4d86-9385-451c28cef7d8")
+	)
+	(label "GND"
+		(at 203.2 204.47 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "36d7651c-ee16-4a88-bdde-226056b93ebd")
+	)
+	(label "LED_DRV"
+		(at 327.66 326.39 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "37fed59b-772b-4efe-a931-5821c6025320")
+	)
+	(label "M4_GATE"
+		(at 203.2 267.97 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "38d2ea0b-e710-448f-96c6-82ec4409d26b")
+	)
+	(label "M3_SW"
+		(at 381 243.84 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "3a96880f-91c0-4854-acf1-ad9f12e89e3f")
+	)
+	(label "M1_SW"
+		(at 276.86 165.1 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "3aa22fa6-c65a-46a2-b502-9b0d187e50a7")
+	)
+	(label "IMU_SCL"
+		(at 160.02 148.59 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "3f10f88c-0da2-4b8b-862f-a8266255fff0")
+	)
+	(label "M2_GATE"
+		(at 274.32 186.69 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "43899187-3ca0-4943-8135-87e718c8be86")
+	)
+	(label "BAT_SENSE"
+		(at 204.47 294.64 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "43e7f794-1ee3-4e94-a061-7b52c05ca6e8")
+	)
+	(label "GND"
+		(at 326.39 205.74 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "44c77795-700a-4c94-b504-b3454a2459a2")
+	)
+	(label "VBAT"
+		(at 328.93 167.64 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "46573634-2e06-46d8-a25e-f38e4373cd2e")
+	)
+	(label "M1_GATE"
+		(at 132.08 182.88 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "46aa8e93-122f-4f53-b71f-fc2053ecadfb")
+	)
+	(label "M1_SW"
+		(at 383.54 167.64 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "47e61e06-5e68-4012-93b8-5ad881ebcdf1")
+	)
+	(label "M2_SW"
+		(at 326.39 189.23 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "4bbaae16-5833-4e54-9816-329f4de6bc49")
+	)
+	(label "GND"
+		(at 73.66 171.45 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "4f60ad99-80d8-41c8-8153-1de9f0db8340")
+	)
+	(label "GND"
+		(at 274.32 191.77 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "51b68a39-9f52-4705-825b-a5695df952fd")
+	)
+	(label "VBAT"
+		(at 326.39 191.77 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "5b6d698c-a56d-4176-a9d2-4ff366ed39dc")
+	)
+	(label "GND"
+		(at 73.66 247.65 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "628167d8-97f4-49ed-810d-d1f89cfd0b3d")
+	)
+	(label "GND"
+		(at 203.2 182.88 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "671cd3c8-575e-4680-bc4f-acbad1bbb0a9")
+	)
+	(label "ARM_SIG"
+		(at 275.59 327.66 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "6ac1965c-6ba4-41d2-b530-2b5334edfdd6")
+	)
+	(label "LED_A"
+		(at 327.66 328.93 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "73370c44-d3e7-4721-8852-e47120deecbb")
+	)
+	(label "LED_A"
+		(at 326.39 271.78 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "767bd65c-73fa-4b18-a924-a919722d086b")
+	)
+	(label "M3_SW"
+		(at 326.39 241.3 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "79627e0e-99d7-470c-bbcb-ce128dbb5816")
+	)
+	(label "M2_PWM"
+		(at 73.66 176.53 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "79dcd09f-c7aa-464a-ba94-e16d8e935638")
+	)
+	(label "VBAT"
+		(at 383.54 165.1 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "7e0a66cd-8b05-4a37-94e9-e3a04487c9d0")
+	)
+	(label "GND"
+		(at 381 251.46 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "7e249f2f-a050-4f02-80e6-6ed03197c458")
+	)
+	(label "M1_SW"
+		(at 328.93 165.1 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "8beed743-76c6-4129-aa3c-04986654d64d")
+	)
+	(label "GND"
+		(at 73.66 260.35 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "8d29f8c9-b740-4ce3-93b2-279dc1fa896d")
+	)
+	(label "IMU_SCL"
+		(at 73.66 168.91 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "928f844b-9fbd-4f90-9c75-a88459a296a9")
+	)
+	(label "M4_PWM"
+		(at 132.08 267.97 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "92a517ef-f664-409c-83dc-6173adc0599d")
+	)
+	(label "3V3"
+		(at 160.02 143.51 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "9321004a-40bb-4aad-9442-b0043bbefacd")
+	)
+	(label "M1_GATE"
+		(at 276.86 162.56 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "95ec8f0f-8b26-480c-853f-61f18ca051f3")
+	)
+	(label "VBAT"
+		(at 326.39 203.2 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "9bc63c96-dc4f-4e45-b489-b53eb914090b")
+	)
+	(label "M3_PWM"
+		(at 73.66 179.07 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "9c72bc94-a1d2-4945-973a-cf3cf903a67a")
+	)
+	(label "VBAT"
+		(at 73.66 262.89 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "a2616412-3cec-4d81-a9d3-e22219af8fd2")
+	)
+	(label "M1_GATE"
+		(at 203.2 180.34 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "aa29b145-3ba3-4bcc-b167-0f265c69e4b6")
+	)
+	(label "GND"
+		(at 326.39 269.24 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "ac017895-ae10-4430-a8a9-e1d78cfcfec0")
+	)
+	(label "M3_GATE"
+		(at 132.08 250.19 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "ae2e07a4-9787-4e99-af95-4157f0852e7a")
+	)
+	(label "GND"
+		(at 160.02 158.75 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "ae5af575-803d-44dd-96e0-39041a60fe0a")
+	)
+	(label "3V3"
+		(at 73.66 255.27 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "b046d64f-cd7b-431b-a36a-e513f4b5e393")
+	)
+	(label "M2_SW"
+		(at 274.32 189.23 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "b082b3eb-2c8d-4fd2-8560-9a44aee1c33e")
+	)
+	(label "M3_GATE"
+		(at 203.2 247.65 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "b0a24a83-8eb1-42d8-a080-8f71e695e078")
+	)
+	(label "GND"
+		(at 326.39 251.46 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "b75df2a0-8a72-4c53-9bc2-844945ea02bc")
+	)
+	(label "M2_PWM"
+		(at 132.08 201.93 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "b91a49fe-65c2-43cf-804c-ad6b95be0e4f")
+	)
+	(label "BAT_SENSE"
+		(at 73.66 242.57 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "bd9ab846-2e15-4c69-9a7f-a0a56438cbc5")
+	)
+	(label "GND"
+		(at 204.47 327.66 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "c251e347-539c-4d3c-9080-a1d4eaf68f7a")
+	)
+	(label "M2_GATE"
+		(at 132.08 204.47 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "c4f093d2-7dc0-4a0d-9a83-e8629bdcd879")
+	)
+	(label "M3_PWM"
+		(at 132.08 247.65 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "c85fe705-e02d-4df5-8a06-2e54307b9b10")
+	)
+	(label "GND"
+		(at 382.27 328.93 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "c92d7224-4b47-4f86-b93a-defe5a1cb6e4")
+	)
+	(label "3V3"
+		(at 326.39 248.92 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "cde66461-10a5-4009-bb5e-b8d6a041ecba")
+	)
+	(label "GND"
+		(at 73.66 209.55 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "d36e34ff-fe35-4a25-b2f3-c2f9c156c0ca")
+	)
+	(label "GND"
+		(at 73.66 184.15 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "d577bdc4-1047-49f8-9dcf-3c84711a22f5")
+	)
+	(label "M3_GATE"
+		(at 274.32 238.76 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "d5fa317b-216a-434e-b7a2-a0e749689b60")
+	)
+	(label "M4_GATE"
+		(at 274.32 292.1 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "d89aad1f-3ce3-4f12-a0f1-781e22710c3c")
+	)
+	(label "GND"
+		(at 203.2 250.19 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "dc6b6c9f-2b04-40a0-8551-e1c5173c7789")
+	)
+	(label "GND"
+		(at 274.32 297.18 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "deaf1d6a-c008-437a-a293-36c6b386e94d")
+	)
+	(label "M4_SW"
+		(at 326.39 294.64 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "e5223904-0ee6-459c-aba4-4b20068370a2")
+	)
+	(label "VBAT"
+		(at 326.39 243.84 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "e6a06345-1345-4b4f-8579-7567ae311b50")
+	)
+	(label "VBAT"
+		(at 381 241.3 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "e96c3edd-e0fa-4ec4-90b5-fb74cf6bfbc4")
+	)
+	(label "LED_DRV"
+		(at 73.66 189.23 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "eb585412-16b1-449d-acf8-07c7d63873fe")
+	)
+	(label "IMU_SDA"
+		(at 73.66 166.37 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "ef860d8c-e65d-474a-9c18-414ad3630de8")
+	)
+	(label "GND"
+		(at 160.02 146.05 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "f03a3e9b-e7d4-40e8-b2e3-08bc4dc04252")
+	)
+	(label "M1_PWM"
+		(at 132.08 180.34 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "f12fd570-0e18-4ec5-8158-bf9a9b429619")
+	)
+	(label "VBAT"
+		(at 382.27 326.39 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "f3b1df6d-c1a2-4c6f-b8d3-09f16195c2bc")
+	)
+	(label "M2_SW"
+		(at 381 191.77 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "f494d4f7-618a-4e59-976e-6034be6812cd")
+	)
+	(label "IMU_INT"
+		(at 160.02 161.29 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "f5033a6c-398a-418e-9092-05e3cb305f91")
+	)
+	(label "GND"
+		(at 203.2 270.51 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "f937194b-3191-41cd-a26a-22ca6c3653aa")
+	)
+	(label "VBAT"
+		(at 381 294.64 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "f95ac463-39c9-4130-b54b-e1c6614a9228")
+	)
+	(label "M4_SW"
+		(at 381 297.18 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "fcf2c58d-54ac-491d-b090-e84f7a2bf9d0")
+	)
+	(label "M1_PWM"
+		(at 73.66 173.99 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "fe041f05-e929-4889-97e6-1e1f6d917755")
+	)
+	(label "GND"
+		(at 73.66 222.25 180)
+		(effects
+			(font
+				(size 0.72 0.72)
+			)
+			(justify right)
+		)
+		(uuid "ff11d1a6-d9c7-4228-afa5-2bd8b12bd404")
+	)
+	(symbol
+		(lib_id "QuadTHT:HDR1X2_6")
+		(at 403.86 295.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "06098d95-2aaf-4053-8cc9-e67a1ecc77c2")
+		(property "Reference" "J5"
+			(at 403.86 290.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "M4 MOTOR / VBAT + SW"
+			(at 403.86 301.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:PinHeader_1x02_P2.54"
+			(at 403.86 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 403.86 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 403.86 295.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5912f745-223c-4954-aeff-8cd66953e7c6")
+		)
+		(pin "2"
+			(uuid "81f03846-2deb-424d-910c-95d0d5f70da8")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:RES_5")
+		(at 154.94 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "06bfbb14-a496-4e30-8b1e-909872b127e0")
+		(property "Reference" "RG1"
+			(at 154.94 176.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100R Gate series"
+			(at 154.94 187.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:R_Axial_P10.16"
+			(at 154.94 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 154.94 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "11519ddf-da19-4cd5-9728-5c47c7b75297")
+		)
+		(pin "2"
+			(uuid "48c56981-e41c-4776-844f-04595bbaca1e")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "RG1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:HDR1X2_6")
+		(at 403.86 242.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "193e90aa-f838-48e6-926b-919d0c0fcc8f")
+		(property "Reference" "J4"
+			(at 403.86 237.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "M3 MOTOR / VBAT + SW"
+			(at 403.86 248.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:PinHeader_1x02_P2.54"
+			(at 403.86 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 403.86 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 403.86 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d9cfc9f0-3447-4532-9e59-c3442c3f612c")
+		)
+		(pin "2"
+			(uuid "0744c990-ce05-4ce0-8d15-81ff1d1303e1")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:RES_5")
+		(at 227.33 293.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2245e131-e4cd-4ec1-92d3-577d36c70d69")
+		(property "Reference" "R11"
+			(at 227.33 287.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100k BAT divider top"
+			(at 227.33 298.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:R_Axial_P10.16"
+			(at 227.33 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 227.33 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 227.33 293.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1ecac503-cc08-4613-9a3e-81c2e9c43ddf")
+		)
+		(pin "2"
+			(uuid "a4a88052-8eed-4a86-a3e4-4a18b2d5db1d")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:RES_5")
+		(at 226.06 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "28cf5dd2-5e02-4aea-9bd9-248887c54555")
+		(property "Reference" "RPD1"
+			(at 226.06 176.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100k Gate pulldown"
+			(at 226.06 187.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:R_Axial_P10.16"
+			(at 226.06 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ba8e3ed-f10b-4c59-a245-f8b8869851fd")
+		)
+		(pin "2"
+			(uuid "e45c2259-34ca-40a0-9574-ff9f941d4dd4")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "RPD1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:RES_5")
+		(at 350.52 327.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3d02b8dc-5b94-4221-9d70-c65748a7064e")
+		(property "Reference" "R14"
+			(at 350.52 322.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1k LED series"
+			(at 350.52 333.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:R_Axial_P10.16"
+			(at 350.52 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 350.52 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 350.52 327.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "baf2609a-3fdf-4f84-bc15-822dafdffd9f")
+		)
+		(pin "2"
+			(uuid "68b485f8-9578-42d1-8139-9ad69056c6fd")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:DIODE_4")
+		(at 351.79 166.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "43dc7569-b153-476f-9efd-32a57dfbdfbd")
+		(property "Reference" "D1"
+			(at 351.79 160.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SB550 Schottky 5A / 50V"
+			(at 351.79 171.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:DO201AD_P15.24"
+			(at 351.79 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 351.79 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 351.79 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd3c0be3-f923-4f3b-aa4d-db6c71d3320d")
+		)
+		(pin "2"
+			(uuid "f1e04f8f-2cee-454d-a589-48bd8e8407ba")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:RES_5")
+		(at 226.06 269.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f107752-f100-447f-87cd-8d1b5c0fdcc3")
+		(property "Reference" "RPD4"
+			(at 226.06 263.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100k Gate pulldown"
+			(at 226.06 274.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:R_Axial_P10.16"
+			(at 226.06 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f2e9d75e-c003-41a2-96dd-fa5eb9be6549")
+		)
+		(pin "2"
+			(uuid "d2088f43-5b0f-4ef9-b35f-51eb03b216f9")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "RPD4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:RES_5")
+		(at 226.06 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "57ed8159-c5e7-45ed-a08c-46dc66348757")
+		(property "Reference" "RPD2"
+			(at 226.06 197.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100k Gate pulldown"
+			(at 226.06 208.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:R_Axial_P10.16"
+			(at 226.06 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8341a430-0999-4aa0-b067-142aaa70275b")
+		)
+		(pin "2"
+			(uuid "b14d5c49-0fb7-48a0-9d57-1f77577a4b1a")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "RPD2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:PICO_1")
+		(at 96.52 215.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a722a1c-4638-4c19-a7d5-87e00fd64961")
+		(property "Reference" "U1"
+			(at 96.52 162.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "Raspberry Pi Pico WH (plug-in)"
+			(at 96.52 269.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:PicoWH_Socket_2x20"
+			(at 96.52 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 96.52 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5faed99-7487-4ce8-a5c2-94568696808f")
+		)
+		(pin "2"
+			(uuid "3b5393b1-4b0e-4b58-a743-9616b8e5ebf8")
+		)
+		(pin "3"
+			(uuid "60a0fb15-ce8a-4cd4-b12c-bffce3ac3e27")
+		)
+		(pin "4"
+			(uuid "c2ac8229-0b76-4d75-80b9-241979028368")
+		)
+		(pin "5"
+			(uuid "82c7bb38-0f24-4d58-ad92-41e67dd5d838")
+		)
+		(pin "6"
+			(uuid "357172f3-894b-4193-bb68-322245961031")
+		)
+		(pin "7"
+			(uuid "e7c7eadc-ee8e-426f-b898-21b1089fd760")
+		)
+		(pin "8"
+			(uuid "5cc18a34-bf89-4b7f-8a55-e934329cdd9a")
+		)
+		(pin "9"
+			(uuid "7af28e47-c6d5-49f6-949d-1d94c1d6bd27")
+		)
+		(pin "10"
+			(uuid "f7695706-017c-4582-b357-5398e1903160")
+		)
+		(pin "11"
+			(uuid "f0e54712-4827-4f30-af72-c7b4cfaf8e78")
+		)
+		(pin "12"
+			(uuid "1f184766-f259-48e5-b379-9da3e425c3c1")
+		)
+		(pin "13"
+			(uuid "0439317f-c9f9-4fe7-b347-e17d106da862")
+		)
+		(pin "14"
+			(uuid "53658255-355f-47d4-b408-58f4ad46ccf9")
+		)
+		(pin "15"
+			(uuid "0b70d77f-f9cf-460d-bf0a-77a4270035f1")
+		)
+		(pin "16"
+			(uuid "52dc94e2-f4ad-427a-86ec-c1a783906c4e")
+		)
+		(pin "17"
+			(uuid "4b3d9f00-cd0a-4993-8a77-c618154a9d4c")
+		)
+		(pin "18"
+			(uuid "d8e15b2f-820c-417f-b295-5a08df3520df")
+		)
+		(pin "19"
+			(uuid "05b6aea4-538e-4e43-84e4-eb8dcc0f17b7")
+		)
+		(pin "20"
+			(uuid "f8ada758-7597-4347-9376-5ea65574ccea")
+		)
+		(pin "21"
+			(uuid "ad3a25ec-c71e-4bcb-8c27-09a5f37108b9")
+		)
+		(pin "22"
+			(uuid "aa1e832e-d0ac-4565-ac57-ff272fcc5460")
+		)
+		(pin "23"
+			(uuid "2516977b-ffea-4f0e-9d60-5a800c347fd4")
+		)
+		(pin "24"
+			(uuid "3f88f2ac-9d8f-411f-894f-d55915b59ab7")
+		)
+		(pin "25"
+			(uuid "4fa0b668-e00b-4061-8a13-d9083692435b")
+		)
+		(pin "26"
+			(uuid "625f28dc-c232-43d6-9b55-5bbe4e2db2ff")
+		)
+		(pin "27"
+			(uuid "f779fd10-196a-41c3-bd61-7d766f4bb090")
+		)
+		(pin "28"
+			(uuid "636193d2-e663-41ee-9dec-4ec274638347")
+		)
+		(pin "29"
+			(uuid "0e28e75c-4933-4ba1-9992-10a64353508a")
+		)
+		(pin "30"
+			(uuid "98497d86-04ed-4bfe-92ef-ca7b17f8cb72")
+		)
+		(pin "31"
+			(uuid "1f0b809e-0e4e-466f-a41e-ad062af1a217")
+		)
+		(pin "32"
+			(uuid "73265f53-49bc-4aa5-aa02-4fc0eeb52251")
+		)
+		(pin "33"
+			(uuid "7c346cda-370f-4a75-a019-e103bfaf1d4f")
+		)
+		(pin "34"
+			(uuid "4d7d2012-b38d-4f88-9f88-807ff2ae710a")
+		)
+		(pin "35"
+			(uuid "fae05f12-1a16-4e12-b579-286c4f0154cb")
+		)
+		(pin "36"
+			(uuid "5e217dcb-8a93-47f0-8a05-96ecf6eeba22")
+		)
+		(pin "37"
+			(uuid "db151e2e-2e4c-444b-b280-4c441f6c1bc6")
+		)
+		(pin "38"
+			(uuid "2599af9a-8c65-4402-9452-4c5a827a19ca")
+		)
+		(pin "39"
+			(uuid "be9cc6a1-5573-49c7-b2d9-06049222ea9c")
+		)
+		(pin "40"
+			(uuid "586a82e0-e0d7-47dc-a0b3-2a7e478863a4")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:HDR1X2_6")
+		(at 406.4 166.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5cf9313a-1391-4b14-9d20-8ca9993c2443")
+		(property "Reference" "J2"
+			(at 406.4 160.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "M1 MOTOR / VBAT + SW"
+			(at 406.4 171.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:PinHeader_1x02_P2.54"
+			(at 406.4 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 406.4 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 406.4 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5cdd498b-38fa-409d-b00c-739cd09c62d3")
+		)
+		(pin "2"
+			(uuid "a368d555-320f-41a3-8544-6d7605b66382")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:LED_11")
+		(at 349.25 270.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6780319d-43c6-4938-95df-937a38d870a1")
+		(property "Reference" "D5"
+			(at 349.25 264.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "3mm red status LED"
+			(at 349.25 276.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:LED_D3"
+			(at 349.25 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 349.25 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 349.25 270.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b125607e-67b2-41b9-95fe-ad02a0200858")
+		)
+		(pin "2"
+			(uuid "516558d5-fb29-43b4-8c6f-63aa2aca4cc2")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:ELKO_9")
+		(at 349.25 204.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "690edc80-7297-4aed-97d5-339e474cc91d")
+		(property "Reference" "C1"
+			(at 349.25 198.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "470uF / 10V low-ESR bulk"
+			(at 349.25 210.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:CP_Radial_D8_P3.5"
+			(at 349.25 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 349.25 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 349.25 204.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e662a758-5f38-4e81-8530-650698f17ec4")
+		)
+		(pin "2"
+			(uuid "8fb74ea5-d49a-4eaf-bd28-4a287fc9bd24")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:RES_5")
+		(at 226.06 248.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "73de62e5-2f05-4c09-a8ce-b143d69fea51")
+		(property "Reference" "RPD3"
+			(at 226.06 243.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100k Gate pulldown"
+			(at 226.06 254.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:R_Axial_P10.16"
+			(at 226.06 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df2653d1-62db-46b6-8ce8-507775728071")
+		)
+		(pin "2"
+			(uuid "434d3bd1-4a3d-4f60-b605-a453c1105c26")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "RPD3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:TO220_3")
+		(at 297.18 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "753e3879-aa56-4810-8481-639915f49fba")
+		(property "Reference" "Q2"
+			(at 297.18 182.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "IRLZ44N Logic-Level MOSFET"
+			(at 297.18 196.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:TO220_Vertical"
+			(at 297.18 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 297.18 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 297.18 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0b56598-23d9-475c-b544-1f90328fe13d")
+		)
+		(pin "2"
+			(uuid "a54f8079-0117-48cb-8e7e-020a06c3b63e")
+		)
+		(pin "3"
+			(uuid "1827935e-5ac2-4d30-b130-f64b355f3feb")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:DIODE_4")
+		(at 349.25 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "75b2538d-477f-40d6-947a-9e877e29a0a8")
+		(property "Reference" "D2"
+			(at 349.25 184.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SB550 Schottky 5A / 50V"
+			(at 349.25 196.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:DO201AD_P15.24"
+			(at 349.25 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 349.25 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 349.25 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3a673bf-5cf0-48de-adc4-0c5c6800e991")
+		)
+		(pin "2"
+			(uuid "a228e65e-e926-429f-aa10-39c43a60da89")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:RES_5")
+		(at 154.94 269.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8a73e525-b3c3-428c-b7e0-bdc40e7a4f5a")
+		(property "Reference" "RG4"
+			(at 154.94 263.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100R Gate series"
+			(at 154.94 274.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:R_Axial_P10.16"
+			(at 154.94 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 154.94 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa80cf83-1812-4844-944d-273fcc0ee925")
+		)
+		(pin "2"
+			(uuid "ea0026ee-64b2-4fdb-8b36-410ca3fef7de")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "RG4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:CAP_10")
+		(at 349.25 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9986bf91-852f-43b5-b034-e534c964f2f8")
+		(property "Reference" "C2"
+			(at 349.25 244.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100nF THT decoupling"
+			(at 349.25 255.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:C_Disc_P2.54"
+			(at 349.25 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 349.25 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 349.25 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "602abde3-8d00-4168-a199-a19059ae1a26")
+		)
+		(pin "2"
+			(uuid "bbe8b4ee-8932-43c8-a2c2-d47278ddf21a")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:HDR1X2_6")
+		(at 403.86 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9e24de21-d7bf-40a7-8a2e-7567404d4175")
+		(property "Reference" "J3"
+			(at 403.86 184.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "M2 MOTOR / VBAT + SW"
+			(at 403.86 196.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:PinHeader_1x02_P2.54"
+			(at 403.86 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 403.86 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 403.86 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f20d45cf-cc1b-4eee-b6ca-334dee841c95")
+		)
+		(pin "2"
+			(uuid "6b77aec4-2bd5-476a-b8f8-ead58802b00c")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:RES_5")
+		(at 227.33 326.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aaed3a81-eacb-4841-981d-8a3efaacfaf5")
+		(property "Reference" "R12"
+			(at 227.33 320.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100k BAT divider bottom"
+			(at 227.33 331.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:R_Axial_P10.16"
+			(at 227.33 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 227.33 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 227.33 326.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "beac0921-1c18-4da2-86f0-10ee843ed60e")
+		)
+		(pin "2"
+			(uuid "aec32c11-3e0c-4634-a78b-8969bd7fefac")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:DIODE_4")
+		(at 349.25 242.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b696ac5a-4c70-4586-be7b-816d7eb4eede")
+		(property "Reference" "D3"
+			(at 349.25 237.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SB550 Schottky 5A / 50V"
+			(at 349.25 248.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:DO201AD_P15.24"
+			(at 349.25 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 349.25 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 349.25 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "84b7b9b0-f883-4b57-819a-1ef7a0a7315b")
+		)
+		(pin "2"
+			(uuid "81a0f21c-9351-4b81-87a1-199ce574c3b4")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:HDR1X2_8")
+		(at 403.86 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b92b38eb-e94c-44f0-909c-3781293698f5")
+		(property "Reference" "J7"
+			(at 403.86 244.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "ARM enable jumper / external switch"
+			(at 403.86 255.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:PinSocket_1x02_P2.54"
+			(at 403.86 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 403.86 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 403.86 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78b19bad-0606-42f2-bf6a-5beb0bf7e671")
+		)
+		(pin "2"
+			(uuid "e791f0ca-317c-4ee3-8759-6f0076e78d9c")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:DIODE_4")
+		(at 349.25 295.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c183f322-091d-450d-8420-e0f913dfe476")
+		(property "Reference" "D4"
+			(at 349.25 290.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SB550 Schottky 5A / 50V"
+			(at 349.25 301.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:DO201AD_P15.24"
+			(at 349.25 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 349.25 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 349.25 295.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf9489cd-bdfd-4fb6-95a9-7a997801abe9")
+		)
+		(pin "2"
+			(uuid "1bdfc9dd-24dc-4783-9dac-78f9dde5c3c3")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:HDR1X8_2")
+		(at 182.88 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c998f412-1cd1-409c-a1d2-c09f02df701d")
+		(property "Reference" "J1"
+			(at 182.88 139.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GY-521 / MPU-6050 module (1x8 socket)"
+			(at 182.88 165.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:Socket_1x08_P2.54"
+			(at 182.88 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 182.88 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 182.88 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c83b0799-d380-4c0b-b6bd-629ae0235de8")
+		)
+		(pin "2"
+			(uuid "006a8301-acec-457a-8c2b-57e3666adbf3")
+		)
+		(pin "3"
+			(uuid "818091cf-23c8-49b8-be2c-f319c9540921")
+		)
+		(pin "4"
+			(uuid "dd03078b-54c4-402f-8f9a-492a9fc0d1ed")
+		)
+		(pin "5"
+			(uuid "97664eb9-b0a8-4154-ad8b-a43def9f15e9")
+		)
+		(pin "6"
+			(uuid "1913da43-e2ff-47db-9b7e-8d983c58bdfb")
+		)
+		(pin "7"
+			(uuid "6d1b87f8-a7af-488f-8ee8-b80ad07f4def")
+		)
+		(pin "8"
+			(uuid "eceb9550-aa6d-4c18-a3e4-20e1780d600d")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:TERM2_7")
+		(at 405.13 327.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cf43d432-17a4-49cd-82f5-bd7930e140bf")
+		(property "Reference" "J6"
+			(at 405.13 322.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1S LiPo input (VBAT/GND)"
+			(at 405.13 333.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:DG127_2P_5.08"
+			(at 405.13 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 405.13 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 405.13 327.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89dd2f5b-8e54-4881-8739-1ac6d1dada32")
+		)
+		(pin "2"
+			(uuid "e93de89f-2459-41be-8131-364b65c22477")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:RES_5")
+		(at 154.94 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dc40698d-106b-49ef-b190-e836fbd55749")
+		(property "Reference" "RG2"
+			(at 154.94 197.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100R Gate series"
+			(at 154.94 208.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:R_Axial_P10.16"
+			(at 154.94 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 154.94 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dbead2b8-46ee-4e9d-849c-991a853a17ba")
+		)
+		(pin "2"
+			(uuid "78a63aac-72a0-4b18-8bbe-d054836a73ce")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "RG2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:TO220_3")
+		(at 297.18 294.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e629a627-6941-4d4c-83a2-ff0862eccf6b")
+		(property "Reference" "Q4"
+			(at 297.18 287.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "IRLZ44N Logic-Level MOSFET"
+			(at 297.18 301.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:TO220_Vertical"
+			(at 297.18 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 297.18 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 297.18 294.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c05520db-3bc9-4419-8ac4-e739da3929d1")
+		)
+		(pin "2"
+			(uuid "c893c9c8-014b-4628-bc92-83e5b7f83c46")
+		)
+		(pin "3"
+			(uuid "51835be0-6487-47c1-ad7d-6a672be082f1")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "Q4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:TO220_3")
+		(at 299.72 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e7c39c3b-d739-45ca-ac76-1fceaf78d770")
+		(property "Reference" "Q1"
+			(at 299.72 158.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "IRLZ44N Logic-Level MOSFET"
+			(at 299.72 171.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:TO220_Vertical"
+			(at 299.72 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 299.72 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 299.72 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "647cdbe2-b34a-4650-afde-6333cd2eaa08")
+		)
+		(pin "2"
+			(uuid "c9163995-0c19-4dd9-b242-59cd8582f310")
+		)
+		(pin "3"
+			(uuid "2ea707bf-0ac6-4040-b055-1c6910a7a839")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:RES_5")
+		(at 154.94 248.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e9c6e660-61b2-4b45-ba31-3b05246f9af5")
+		(property "Reference" "RG3"
+			(at 154.94 243.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100R Gate series"
+			(at 154.94 254.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:R_Axial_P10.16"
+			(at 154.94 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 154.94 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "62097254-8c88-47bb-8e00-709cfef98852")
+		)
+		(pin "2"
+			(uuid "1a1ecdb6-d04e-487a-a32e-bd49ba81a071")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "RG3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:TO220_3")
+		(at 297.18 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f1eed60d-ecd6-42f1-991f-b0e55f8a19b4")
+		(property "Reference" "Q3"
+			(at 297.18 234.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "IRLZ44N Logic-Level MOSFET"
+			(at 297.18 248.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:TO220_Vertical"
+			(at 297.18 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 297.18 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 297.18 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b99fda0a-016c-4daf-9b5f-aef5cee04e83")
+		)
+		(pin "2"
+			(uuid "d4fd73c6-041a-4957-a5ab-e3750b3c56a1")
+		)
+		(pin "3"
+			(uuid "6ddff9aa-9185-4587-ab87-b03d35ef7447")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "QuadTHT:RES_5")
+		(at 298.45 326.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ffa9bb84-537f-4797-8c50-57e403450d31")
+		(property "Reference" "R13"
+			(at 298.45 320.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "10k ARM pull-up"
+			(at 298.45 331.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "QuadTHT:R_Axial_P10.16"
+			(at 298.45 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 298.45 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 298.45 326.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9049c753-2f95-4d13-84ab-686f99df4fad")
+		)
+		(pin "2"
+			(uuid "7251ec68-8417-4459-bada-cdb3979e00dd")
+		)
+		(instances
+			(project "Drone_FC"
+				(path "/489294cb-fb30-4123-b886-04ea041ac3d4"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

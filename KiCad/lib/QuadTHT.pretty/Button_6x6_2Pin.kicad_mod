@@ -1,0 +1,8 @@
+(footprint "Button_6x6_2Pin" (version 20241229) (generator "pcbnew") (layer "F.Cu") (at 0 0) (attr through_hole)
+(fp_text reference "REF**" (at 0 -5.1) (layer "F.SilkS") (effects (font (size 0.9 0.9) (thickness 0.14))))
+(fp_text value "KILL button (momentary, NO)" (at 0 5.1) (layer "F.Fab") (effects (font (size 0.7 0.7) (thickness 0.12))))
+(fp_rect (start -3.5 -3.5) (end 3.5 3.5) (stroke (width 0.12) (type default)) (fill none) (layer "F.Fab"))
+(fp_rect (start -3.9 -3.9) (end 3.9 3.9) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd"))
+(pad "1" thru_hole rect (at -2.54 0) (size 2 2) (drill 0.9) (layers "*.Cu" "*.Mask"))
+(pad "2" thru_hole circle (at 2.54 0) (size 2 2) (drill 0.9) (layers "*.Cu" "*.Mask"))
+)
