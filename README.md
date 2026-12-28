@@ -1,4 +1,4 @@
-# CraftDone – THT Quadcopter Project
+<img width="1097" height="855" alt="remote PCB (1)" src="https://github.com/user-attachments/assets/99a7f150-b397-45be-b2a4-a954cd123e5c" /># CraftDone – THT Quadcopter Project
 
 ## 1. Project Overview
 
@@ -81,4 +81,16 @@ The design still needs to be assembled and thoroughly tested. In particular, the
 ---
 
 # 9. Project Screenshots
+<img width="1789" height="895" alt="Screenshot 2026-12-26 120518" src="https://github.com/user-attachments/assets/73fcadcd-da02-409d-bab1-beb6b9ab8c2c" />
+<img width="1787" height="711" alt="Screenshot 2026-12-28 141013" src="https://github.com/user-attachments/assets/4863cd2a-f2d0-43d8-85db-b182a3f5e556" />
+<img width="1801" height="691" alt="Screenshot 2026-12-28 140944" src="https://github.com/user-attachments/assets/6e06b3d7-bb4a-4d4f-91ca-21e8b02d47c9" />
+<img width="1733" height="1121" alt="Screenshot 2026-12-27 234620" src="https://github.com/user-attachments/assets/ef40be0b-de0c-4a85-82b7-7bef82d18868" />
+<img width="1431" height="968" alt="Screenshot 2026-12-27 234211" src="https://github.com/user-attachments/assets/6e93e674-1998-401b-b2a9-38338018324f" />
+<img width="1703" height="1067" alt="Screenshot 2026-12-27 233755" src="https://github.com/user-attachments/assets/1cabd222-3b3e-4665-a377-f45a990d34ee" />
+<img width="1136" height="912" alt="Screenshot 2026-12-27 195214" src="https://github.com/user-attachments/assets/a0b9d818-1af6-4c64-bc45-e9b8a9701449" />
+<img width="1722" height="1252" alt="Screenshot 2026-12-27 165101" src="https://github.com/user-attachments/assets/38e56e87-7a04-4ea9-a85b-e9c9765f015f" />
+<img width="1792" height="1166" alt="Screenshot 2026-12-27 103531" src="https://github.com/user-attachments/assets/6af82c12-f2a0-413b-9c43-4dd20fbc9ef5" />
+<img width="1886" height="881" alt="Screenshot 2026-12-27 103435" src="https://github.com/user-attachments/assets/958f43c2-807d-40e2-a34a-47cfe113592e" />
+<img width="1160" height="849" alt="Screenshot 2026-12-26 190002" src="https://github.com/user-attachments/assets/5bb3e9dd-eaf5-4f35-b2a0-ebb520b42707" />
+<img width="1385" height="805" alt="Screenshot 2026-12-26 120535" src="https://github.com/user-attachments/assets/277cd078-dcd1-4673-9dfa-aa83bce93648" />
 
